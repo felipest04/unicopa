@@ -1,10 +1,11 @@
 import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, Text, View, Image} from 'react-native';
 
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
+       <Image source={require("./assets/unicopa.png")} style={styles.logo} />
+      <Text style={styles.texto}>Calendário</Text>
       <StatusBar style="auto" />
     </View>
   );
@@ -13,8 +14,20 @@ export default function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#fff',
+    backgroundColor: '#010314',
+  
     alignItems: 'center',
     justifyContent: 'center',
+  },
+  
+  texto: {
+    color: '#ffff', 
+    fontSize: 30,
+  },
+  logo: {
+    width: 120,
+    height: 120,
+    resizeMode: "contain",
+    marginBottom: 20,
   },
 });
